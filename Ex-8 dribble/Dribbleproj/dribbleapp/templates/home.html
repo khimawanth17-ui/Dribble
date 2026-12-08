@@ -1,0 +1,239 @@
+{% extends "base.html" %}
+
+{% block title %}Dribbble Clone - Show and tell for designers{% endblock %}
+
+{% block content %}
+
+    <!-- Step 5: Headline banner with search bar -->
+    <section class="text-bg-secondary py-4">
+        <div class="container-xxl text-center py-2">
+            <h1 class="h2 fw-bold mb-1">What are you working on?</h1>
+            <p class="fs-5 mb-3 text-light opacity-75">Dribbble is show and tell for designers.</p>
+
+            <form action="#" method="get" class="row justify-content-center mb-3">
+                <div class="col-12 col-md-8 col-lg-5">
+                    <div class="input-group">
+                        <input type="text" name="q" class="form-control" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-light" type="submit">Search</button>
+                    </div>
+                </div>
+            </form>
+
+            <a href="#" class="btn btn-light me-2">Learn more</a>
+            <a href="#" class="btn btn-danger">Sign up</a>
+        </div>
+    </section>
+
+    <!-- Filter bar -->
+    <section class="bg-white border-bottom">
+        <div class="container-xxl d-flex justify-content-end gap-2 py-2">
+            <select class="form-select form-select-sm w-auto border-0 fw-semibold" aria-label="Sort">
+                <option>Popular</option>
+                <option>Recent</option>
+            </select>
+            <select class="form-select form-select-sm w-auto border-0 fw-semibold" aria-label="Type">
+                <option>Shots</option>
+                <option>Designers</option>
+            </select>
+            <select class="form-select form-select-sm w-auto border-0 fw-semibold" aria-label="Time">
+                <option>Now</option>
+                <option>This week</option>
+                <option>This month</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Step 6: Shot containers -->
+    <section class="container-xxl mt-4">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot1/600/450" class="img-fluid rounded w-100" alt="Mobile banking app">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 4,044</span>
+                                <span class="me-2">&#128172; 14</span>
+                                <span>&#9829; 290</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av1/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Famous</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot2/600/450" class="img-fluid rounded w-100" alt="Travel landing page">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 2,404</span>
+                                <span class="me-2">&#128172; 13</span>
+                                <span>&#9829; 236</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av2/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Balkan Brothers</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot3/600/450" class="img-fluid rounded w-100" alt="Photo directory dashboard">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 3,985</span>
+                                <span class="me-2">&#128172; 17</span>
+                                <span>&#9829; 264</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av3/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Jan Losert</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot4/600/450" class="img-fluid rounded w-100" alt="Fashion editorial layout">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 2,602</span>
+                                <span class="me-2">&#128172; 23</span>
+                                <span>&#9829; 186</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av4/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Mattias Johansson</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot5/600/450" class="img-fluid rounded w-100" alt="Space mascot animation">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 1,841</span>
+                                <span class="me-2">&#128172; 6</span>
+                                <span>&#9829; 158</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av5/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Aarav Mehta</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot6/600/450" class="img-fluid rounded w-100" alt="City colour grid">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 2,179</span>
+                                <span class="me-2">&#128172; 4</span>
+                                <span>&#9829; 158</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av6/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Sofia Alvarez</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot7/600/450" class="img-fluid rounded w-100" alt="Neon skyline illustration">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 1,872</span>
+                                <span class="me-2">&#128172; 8</span>
+                                <span>&#9829; 148</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av7/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Liam Chen</a>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="p-2">
+                        <img src="https://picsum.photos/seed/shot8/600/450" class="img-fluid rounded w-100" alt="Calendar app interface">
+                        <!-- Stats row -->
+                        <div class="d-flex justify-content-between align-items-center small text-secondary mt-2">
+                            <span>&#128279;</span>
+                            <span>
+                                <span class="me-2">&#128065; 2,167</span>
+                                <span class="me-2">&#128172; 9</span>
+                                <span>&#9829; 134</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 7: Designer name -->
+                <div class="d-flex align-items-center gap-2 mt-2 px-1">
+                    <img src="https://picsum.photos/seed/av8/40/40" class="rounded-circle" width="24" height="24" alt="">
+                    <a href="#" class="link-primary text-decoration-none fw-semibold">Priya Nair</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Step 8: Call to action -->
+    <section class="container-xxl mt-5">
+        <div class="bg-dark text-light rounded-3 p-5 text-center">
+            <h2 class="fw-bold mb-2">Find your next design inspiration</h2>
+            <p class="text-secondary mb-4">Join a community of millions of designers sharing their work.</p>
+            <a href="#" class="btn btn-danger btn-lg me-2">Join Dribbble</a>
+            <a href="#" class="btn btn-outline-light btn-lg">Explore</a>
+        </div>
+    </section>
+
+{% endblock %}
